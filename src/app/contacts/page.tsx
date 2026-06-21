@@ -3,7 +3,7 @@ import { Mail, Globe } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contacts",
-  description: "Get in touch with Vasily Bailin for commissions and collaborations.",
+  description: "Get in touch with Vasily Beylin for commissions and collaborations.",
 };
 
 export default function ContactsPage() {
@@ -26,10 +26,10 @@ export default function ContactsPage() {
             For commissions, licensing, and press inquiries.
           </p>
           <a
-            href="mailto:hello@akmelika.com"
+            href="mailto:candelay1968@gmail.com"
             className="text-accent underline-offset-4 hover:underline"
           >
-            hello@akmelika.com
+            candelay1968@gmail.com
           </a>
         </article>
 

@@ -1,23 +1,54 @@
 {
   "slug": "pavlovs-mammoth",
-  "title": "Pavlov's Mammoth",
-  "subtitle": "Documentary score for Ataman Production",
-  "description": "Original composition for a 2020 documentary exploring science, memory, and extinction.",
-  "cover": "/albums/2020 Akmelika/mp3/ALBUM COVER.jpg",
+  "title": "Mammoth of Pavlov",
+  "subtitle": "Documentary short · International festival circuit · 2020",
+  "description": "A cinematic odyssey of Russian researchers to the remote New Siberian Islands in search of a relic creature — original score by Vasily Beylin.",
+  "cover": "/mammothofpavlovcover.png",
   "tags": ["film", "documentary", "composer"],
   "publishedAt": "2020-06-15",
   "featured": true,
   "blocks": [
     {
       "type": "text",
-      "markdown": "Score for **Pavlov's Mammoth**, a documentary produced by Ataman Production. The music bridges archival scientific narrative with contemporary emotional resonance — sparse piano motifs, processed field recordings, and orchestral swells.\n\n[View on Kinopoisk](https://www.kinopoisk.ru/film/4493182/)"
+      "markdown": "**Documentary short** · International festival circuit\n\n[View on Kinopoisk](https://www.kinopoisk.ru/film/4493182/)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Festivals"
+    },
+    {
+      "type": "text",
+      "markdown": "Cannes Lions, Ethnografilm Paris, Peloponnisos International Documentary Festival, London Eco Film Festival, Academia Film Olomouc, Master Doc, Eurobest."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Synopsis"
+    },
+    {
+      "type": "text",
+      "markdown": "A cinematic odyssey of Russian researchers and scientists from the Academy of Sciences of the Republic of Sakha (Yakutia) to the remote New Siberian Islands. A high-stakes expedition in search of a relic creature, captured through unique observational footage. A story of real discoveries that sent shockwaves through the global scientific community."
+    },
+    {
+      "type": "youtube",
+      "videoId": "PHFfL2UB-4I",
+      "title": "Trailer"
+    },
+    {
+      "type": "youtube",
+      "videoId": "dXw7Tbs-jQY",
+      "title": "Film"
     },
     {
       "type": "table",
-      "headers": ["Role", "Year", "Production"],
+      "headers": ["Role", "Credit"],
       "rows": [
-        ["Composer", "2020", "Ataman Production"],
-        ["Format", "Documentary", "Feature-length"]
+        ["Director", "Konstantin Atamanyuk"],
+        ["Cinematography", "Konstantin Atamanyuk, Timofey Khvostov"],
+        ["Sound", "Anton Bulle"],
+        ["Composer", "Vasily Beylin"],
+        ["Producers", "Konstantin Atamanyuk, Timofey Khvostov"]
       ]
     }
   ]

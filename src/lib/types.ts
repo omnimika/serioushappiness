@@ -26,6 +26,8 @@ export type Track = {
   title: string;
   src: string;
   duration?: string;
+  lyrics?: string;
+  credits?: string;
 };
 
 export type Album = {
@@ -35,6 +37,7 @@ export type Album = {
   year: number;
   cover: string;
   description?: string;
+  linerNotes?: string;
   tags?: string[];
   tracks: Track[];
 };
@@ -46,10 +49,15 @@ export type ArtWork = {
   medium?: string;
   venue?: string;
   image?: string;
+  images?: { src: string; alt: string; caption?: string }[];
   description?: string;
 };
 
+export type BioSegment =
+  | { type: "text"; value: string }
+  | { type: "link"; label: string; href: string; external?: boolean };
+
 export type BioSection = {
   title: string;
-  items: string[];
+  items: BioSegment[][];
 };

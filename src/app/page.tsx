@@ -17,7 +17,7 @@ export default function HomePage() {
           Portfolio
         </p>
         <h1 className="font-display text-5xl leading-[1.05] sm:text-6xl">
-          Vasily Bailin
+          Vasily Beylin
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
           Composer, sound producer, and artist. Film scores, underground culture,

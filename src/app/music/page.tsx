@@ -1,8 +1,8 @@
 "use client";
 
-import { Play } from "lucide-react";
-
 import { useAudio } from "@/components/player/audio-provider";
+import { AlbumLinerNotes } from "@/components/music/album-liner-notes";
+import { TrackListItem } from "@/components/music/track-list-item";
 import { AlbumCard } from "@/components/ui/album-card";
 import { getAllAlbums } from "@/lib/music";
 
@@ -16,8 +16,8 @@ export default function MusicPage() {
         <p className="mb-4 text-xs uppercase tracking-[0.25em] text-accent">Music</p>
         <h1 className="font-display text-5xl leading-tight">Albums</h1>
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-          Releases as AkmelikA and Twilight Lounge Records. Use the global player
-          to listen while browsing the site.
+          Releases as AkmelikA and Twilight Lounge Records. Tap the scroll icon on any
+          track to read lyrics and credits while listening.
         </p>
       </section>
 
@@ -39,21 +39,20 @@ export default function MusicPage() {
                   <span className="text-muted-foreground">({album.year})</span>
                 </p>
               </div>
-              <ol>
+              {album.linerNotes ? (
+                <div className="border-b border-border/60 px-4 py-5 sm:px-6">
+                  <AlbumLinerNotes album={album} />
+                </div>
+              ) : null}
+              <ol className="divide-y divide-border/60">
                 {album.tracks.map((track, index) => (
-                  <li key={track.id}>
-                    <button
-                      type="button"
-                      onClick={() => playAlbum(album.id, index)}
-                      className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/40"
-                    >
-                      <span className="w-8 text-xs text-muted-foreground">
-                        {(index + 1).toString().padStart(2, "0")}
-                      </span>
-                      <span className="flex-1 text-sm">{track.title}</span>
-                      <Play className="h-3.5 w-3.5 text-muted-foreground" />
-                    </button>
-                  </li>
+                  <TrackListItem
+                    key={track.id}
+                    track={track}
+                    index={index}
+                    albumId={album.id}
+                    onPlay={() => playAlbum(album.id, index)}
+                  />
                 ))}
               </ol>
             </div>

@@ -1,8 +1,8 @@
 "use client";
 
-import { Play } from "lucide-react";
-
 import { useAudio } from "@/components/player/audio-provider";
+import { AlbumLinerNotes } from "@/components/music/album-liner-notes";
+import { TrackListItem } from "@/components/music/track-list-item";
 import { AlbumCard } from "@/components/ui/album-card";
 import { getAlbumById } from "@/lib/music";
 
@@ -25,25 +25,24 @@ export function AlbumBlock({ albumId }: AlbumBlockProps) {
   return (
     <div className="space-y-4">
       <AlbumCard album={album} />
-      <div className="rounded-2xl border border-border/60 bg-card">
+      {album.linerNotes ? (
+        <div className="rounded-2xl border border-border/60 bg-card px-4 py-5 sm:px-6">
+          <AlbumLinerNotes album={album} />
+        </div>
+      ) : null}
+      <div className="overflow-hidden rounded-2xl border border-border/60 bg-card">
         <div className="border-b border-border/60 px-4 py-3">
           <p className="text-sm font-medium">Tracklist</p>
         </div>
         <ol className="divide-y divide-border/60">
           {album.tracks.map((track, index) => (
-            <li key={track.id}>
-              <button
-                type="button"
-                onClick={() => playAlbum(album.id, index)}
-                className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/50"
-              >
-                <span className="w-6 text-xs text-muted-foreground">
-                  {(index + 1).toString().padStart(2, "0")}
-                </span>
-                <span className="flex-1 text-sm">{track.title}</span>
-                <Play className="h-3.5 w-3.5 text-muted-foreground" />
-              </button>
-            </li>
+            <TrackListItem
+              key={track.id}
+              track={track}
+              index={index}
+              albumId={album.id}
+              onPlay={() => playAlbum(album.id, index)}
+            />
           ))}
         </ol>
       </div>

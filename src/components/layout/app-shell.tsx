@@ -11,7 +11,9 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <AudioProvider>
       <SiteHeader />
-      <main className="flex-1 pb-24">{children}</main>
+      <main className="flex-1 pb-[var(--player-offset,5.5rem)] transition-[padding] duration-300">
+        {children}
+      </main>
       <SiteFooter />
       <GlobalPlayer />
     </AudioProvider>

@@ -9,6 +9,7 @@
   --border: #2a2520;
   --accent: #c4a574;
   --accent-foreground: #0a0908;
+  --player-offset: 5.5rem;
 }
 
 @theme inline {
@@ -61,4 +62,10 @@ input[type="range"]::-webkit-slider-thumb {
   margin-top: -4px;
   border-radius: 999px;
   background: var(--accent);
+}
+
+/* Subtle scrollbar for player lyrics panel */
+.player-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
 }

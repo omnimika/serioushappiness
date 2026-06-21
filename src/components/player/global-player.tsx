@@ -1,9 +1,19 @@
 "use client";
 
 import Image from "next/image";
-import { Pause, Play, SkipBack, SkipForward } from "lucide-react";
+import {
+  ChevronDown,
+  Pause,
+  Play,
+  ScrollText,
+  SkipBack,
+  SkipForward,
+} from "lucide-react";
+import { useEffect, useState } from "react";
 
+import { TrackDetails } from "@/components/music/track-details";
 import { useAudio } from "@/components/player/audio-provider";
+import { hasTrackDetails } from "@/lib/track-meta";
 import { cn, encodePublicPath } from "@/lib/utils";
 
 function formatTime(seconds: number): string {
@@ -25,6 +35,30 @@ export function GlobalPlayer() {
     seek,
   } = useAudio();
 
+  const [detailsOpen, setDetailsOpen] = useState(false);
+  const hasDetails = currentTrack ? hasTrackDetails(currentTrack) : false;
+
+  useEffect(() => {
+    if (!hasDetails) {
+      setDetailsOpen(false);
+    }
+  }, [currentTrack?.id, hasDetails]);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (!currentTrack) {
+      root.style.setProperty("--player-offset", "0px");
+      return;
+    }
+
+    const offset = detailsOpen ? "min(52vh, 28rem)" : "4.75rem";
+    root.style.setProperty("--player-offset", offset);
+
+    return () => {
+      root.style.setProperty("--player-offset", "0px");
+    };
+  }, [currentTrack, detailsOpen]);
+
   if (!currentTrack) return null;
 
   const progressPercent = duration > 0 ? (progress / duration) * 100 : 0;
@@ -36,6 +70,33 @@ export function GlobalPlayer() {
         "pb-[env(safe-area-inset-bottom)]",
       )}
     >
+      {detailsOpen && hasDetails ? (
+        <div className="border-b border-border/40">
+          <div className="player-scroll mx-auto max-h-[min(52vh,28rem)] max-w-6xl overflow-y-auto px-4 py-5 sm:px-6">
+            <div className="mb-4 flex items-start justify-between gap-4">
+              <div>
+                <p className="text-xs uppercase tracking-[0.2em] text-accent">Now playing</p>
+                <h2 className="mt-1 font-display text-2xl leading-tight sm:text-3xl">
+                  {currentTrack.title}
+                </h2>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {currentTrack.album.title} · {currentTrack.album.year}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setDetailsOpen(false)}
+                className="rounded-full p-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+                aria-label="Close lyrics and credits"
+              >
+                <ChevronDown className="h-4 w-4" />
+              </button>
+            </div>
+            <TrackDetails key={currentTrack.id} track={currentTrack} variant="panel" />
+          </div>
+        </div>
+      ) : null}
+
       <div
         className="absolute inset-x-0 top-0 h-0.5 bg-muted"
         role="presentation"
@@ -46,7 +107,7 @@ export function GlobalPlayer() {
         />
       </div>
 
-      <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 sm:gap-4 sm:px-6">
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-md bg-muted">
             <Image
@@ -57,15 +118,48 @@ export function GlobalPlayer() {
               sizes="48px"
             />
           </div>
-          <div className="min-w-0">
+          <button
+            type="button"
+            onClick={() => hasDetails && setDetailsOpen((prev) => !prev)}
+            disabled={!hasDetails}
+            className={cn(
+              "min-w-0 text-left transition-opacity",
+              hasDetails ? "hover:opacity-80" : "cursor-default",
+            )}
+            aria-expanded={detailsOpen}
+            aria-label={
+              hasDetails
+                ? detailsOpen
+                  ? "Hide lyrics and credits"
+                  : "Show lyrics and credits"
+                : undefined
+            }
+          >
             <p className="truncate text-sm font-medium">{currentTrack.title}</p>
             <p className="truncate text-xs text-muted-foreground">
               {currentTrack.album.title} · {currentTrack.album.year}
             </p>
-          </div>
+          </button>
         </div>
 
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-1 sm:gap-2">
+          {hasDetails ? (
+            <button
+              type="button"
+              onClick={() => setDetailsOpen((prev) => !prev)}
+              className={cn(
+                "rounded-full p-2 transition-colors sm:inline-flex",
+                detailsOpen
+                  ? "bg-muted text-accent"
+                  : "text-muted-foreground hover:bg-muted hover:text-foreground",
+              )}
+              aria-expanded={detailsOpen}
+              aria-label={detailsOpen ? "Hide lyrics and credits" : "Show lyrics and credits"}
+            >
+              <ScrollText className="h-4 w-4" />
+            </button>
+          ) : null}
+
           <button
             type="button"
             onClick={playPrevious}
@@ -96,7 +190,7 @@ export function GlobalPlayer() {
           </button>
         </div>
 
-        <div className="hidden min-w-[120px] items-center gap-2 text-xs text-muted-foreground sm:flex">
+        <div className="hidden min-w-[120px] items-center gap-2 text-xs text-muted-foreground md:flex">
           <span>{formatTime(progress)}</span>
           <input
             type="range"

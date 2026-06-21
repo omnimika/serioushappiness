@@ -16,7 +16,7 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-4 py-5 sm:px-6">
         <Link href="/" className="group">
           <p className="font-display text-xl tracking-wide text-foreground transition-opacity group-hover:opacity-80">
-            Vasily Bailin
+            Vasily Beylin
           </p>
           <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
             Composer · Artist

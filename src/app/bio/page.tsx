@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Download, FileText } from "lucide-react";
 
+import { BioRichText } from "@/components/bio/bio-rich-text";
 import { bioIntro, bioSections } from "@/lib/bio";
 
 export const metadata: Metadata = {
   title: "Bio",
-  description: "Biography and CV of Vasily Bailin — composer, producer, and artist.",
+  description: "Biography and CV of Vasily Beylin — composer, producer, and artist.",
 };
 
 export default function BioPage() {
@@ -14,7 +15,7 @@ export default function BioPage() {
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <section className="mb-12 max-w-3xl">
         <p className="mb-4 text-xs uppercase tracking-[0.25em] text-accent">Bio</p>
-        <h1 className="font-display text-5xl leading-tight">Vasily Bailin</h1>
+        <h1 className="font-display text-5xl leading-tight">Vasily Beylin</h1>
         <p className="mt-6 text-lg leading-relaxed text-muted-foreground">{bioIntro}</p>
       </section>
 
@@ -35,7 +36,7 @@ export default function BioPage() {
         </a>
         <a
           href="/CV.pdf"
-          download="Vasily-Bailin-CV.pdf"
+          download="Vasily-Beylin-CV.pdf"
           className="flex items-center gap-4 rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:border-border"
         >
           <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-muted">
@@ -56,9 +57,9 @@ export default function BioPage() {
           >
             <h2 className="mb-4 font-display text-2xl">{section.title}</h2>
             <ul className="space-y-2 text-muted-foreground">
-              {section.items.map((item) => (
-                <li key={item} className="leading-relaxed">
-                  {item}
+              {section.items.map((item, index) => (
+                <li key={index} className="leading-relaxed">
+                  <BioRichText segments={item} />
                 </li>
               ))}
             </ul>

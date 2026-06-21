@@ -17,11 +17,11 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Vasily Bailin — Composer & Artist",
-    template: "%s · Vasily Bailin",
+    default: "Vasily Beylin — Composer & Artist",
+    template: "%s · Vasily Beylin",
   },
   description:
-    "Portfolio of Vasily Bailin — composer, sound producer, recording engineer, and artist. Film scores, albums, art, and selected works.",
+    "Portfolio of Vasily Beylin — composer, sound producer, recording engineer, and artist. Film scores, albums, art, and selected works.",
   metadataBase: new URL("https://serioushappiness.vercel.app"),
 };
 
