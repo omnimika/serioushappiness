@@ -1,0 +1,49 @@
+{
+  "slug": "ypsilon-moscow",
+  "title": "Ypsilon Moscow",
+  "subtitle": "Underground venue & cultural hub",
+  "description": "Founding and running one of Moscow's most influential underground venues from 2012 to 2018.",
+  "cover": "/albums/2013 Twilight Lounge pt.1/mp3/cover.jpg",
+  "tags": ["venue", "curator", "live music"],
+  "publishedAt": "2018-12-01",
+  "featured": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A breeding ground for Moscow's underground"
+    },
+    {
+      "type": "text",
+      "markdown": "Ypsilon was one of the most influential underground venues in Moscow throughout 2013–2019. It held iconic performances by artists from all over the world and became a breeding ground for hundreds of local bands and performers."
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/albums/2013 Twilight Lounge pt.1/mp3/cover.jpg",
+          "alt": "Ypsilon era — Twilight Lounge",
+          "caption": "Twilight Lounge vol. 1 era"
+        },
+        {
+          "src": "/albums/2020 Akmelika/mp3/ALBUM COVER.jpg",
+          "alt": "AkmelikA studio period",
+          "caption": "Studio period, 2020"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "headers": ["Metric", "Count"],
+      "rows": [
+        ["Live gigs", "1000+"],
+        ["Parties", "4000+"],
+        ["Years active", "2012–2018"]
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "International guests included **Kid Koala**, **Eric Copeland**, **Sun Araw**, **Pop.1280**, **Turzi**, and many more. Local scene pillars such as Shortparis, Spasibo, ::vtol::, and BROM regularly performed on the stage."
+    }
+  ]
+}

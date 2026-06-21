@@ -1,0 +1,39 @@
+{
+  "slug": "akmelika-2020",
+  "title": "AkmelikA",
+  "subtitle": "Self-titled album, 2020",
+  "description": "Full-length release blending cinematic electronics, krautrock pulse, and experimental song forms.",
+  "cover": "/albums/2020 Akmelika/mp3/ALBUM COVER.jpg",
+  "tags": ["music", "akmelika", "album"],
+  "publishedAt": "2020-09-01",
+  "featured": true,
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "The 2020 **AkmelikA** album collects eight tracks recorded across several years of studio experimentation. From the motorik drive of *Sliding Along* to the nocturnal ambience of *Black Pearl*, the record maps a personal geography of sound."
+    },
+    {
+      "type": "album",
+      "albumId": "akmelika-2020"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Track listing"
+    },
+    {
+      "type": "table",
+      "headers": ["#", "Title"],
+      "rows": [
+        ["01", "Sliding Along"],
+        ["02", "Particles"],
+        ["03", "Surfing Jesus"],
+        ["04", "Thriller"],
+        ["05", "Puma"],
+        ["06", "Spooky Olive"],
+        ["07", "Afternoon"],
+        ["08", "Black Pearl"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "cardboard-media",
+  "title": "Cardboard Media",
+  "subtitle": "Yandex retail campaign",
+  "description": "Original score for an award-winning Yandex Marketplace advertising campaign.",
+  "cover": "/albums/2020 Akmelika/mp3/ALBUM COVER.jpg",
+  "tags": ["advertising", "composer", "yandex"],
+  "publishedAt": "2021-03-10",
+  "featured": false,
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Composition for **Cardboard Media**, a Yandex retail marketplace campaign recognised at the ADC Awards. The brief called for playful, tactile sonics that mirror the campaign's handmade cardboard aesthetic."
+    },
+    {
+      "type": "youtube",
+      "videoId": "19x7QZzjLeg",
+      "title": "Reference — Midnite Cobras Boiler Room (production style)"
+    }
+  ]
+}

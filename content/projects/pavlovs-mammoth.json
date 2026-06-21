@@ -1,0 +1,24 @@
+{
+  "slug": "pavlovs-mammoth",
+  "title": "Pavlov's Mammoth",
+  "subtitle": "Documentary score for Ataman Production",
+  "description": "Original composition for a 2020 documentary exploring science, memory, and extinction.",
+  "cover": "/albums/2020 Akmelika/mp3/ALBUM COVER.jpg",
+  "tags": ["film", "documentary", "composer"],
+  "publishedAt": "2020-06-15",
+  "featured": true,
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Score for **Pavlov's Mammoth**, a documentary produced by Ataman Production. The music bridges archival scientific narrative with contemporary emotional resonance — sparse piano motifs, processed field recordings, and orchestral swells.\n\n[View on Kinopoisk](https://www.kinopoisk.ru/film/4493182/)"
+    },
+    {
+      "type": "table",
+      "headers": ["Role", "Year", "Production"],
+      "rows": [
+        ["Composer", "2020", "Ataman Production"],
+        ["Format", "Documentary", "Feature-length"]
+      ]
+    }
+  ]
+}
