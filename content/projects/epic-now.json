@@ -37,47 +37,47 @@
       "type": "videos",
       "videos": [
         {
-          "src": "/projects/epicnow/Epicure.Nowhere-.mov",
+          "src": "/projects/epicnow/00 Epicure.Nowhere-.mov",
           "title": "Intro",
           "number": "00"
         },
         {
-          "src": "/projects/epicnow/Space-.mov",
+          "src": "/projects/epicnow/01 Space-.mov",
           "title": "Space",
           "number": "01"
         },
         {
-          "src": "/projects/epicnow/Underwater-.mov",
+          "src": "/projects/epicnow/02 Underwater-.mov",
           "title": "Underwater",
           "number": "02"
         },
         {
-          "src": "/projects/epicnow/Grottos-.mov",
+          "src": "/projects/epicnow/03 Grotto-.mov",
           "title": "Grotto",
           "number": "03"
         },
         {
-          "src": "/projects/epicnow/Opera-.mov",
+          "src": "/projects/epicnow/04 Opera-.mov",
           "title": "Opera",
           "number": "04"
         },
         {
-          "src": "/projects/epicnow/Japan-.mov",
+          "src": "/projects/epicnow/05 Japan-.mov",
           "title": "Japan",
           "number": "05"
         },
         {
-          "src": "/projects/epicnow/Jungle-.mov",
+          "src": "/projects/epicnow/06 Jungle-.mov",
           "title": "Jungle",
           "number": "06"
         },
         {
-          "src": "/projects/epicnow/Epicure.Nowhere-.mp4",
+          "src": "/projects/epicnow/07 Sakura.mov",
           "title": "Sakura",
           "number": "07"
         },
         {
-          "src": "/projects/epicnow/Epicure.Nowhere-.mp4",
+          "src": "/projects/epicnow/08 Tokyo.mov",
           "title": "Tokyo",
           "number": "08"
         }
