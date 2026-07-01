@@ -28,7 +28,7 @@ export default function HomePage() {
       {featured.length > 0 ? (
         <section className="mb-20 space-y-12">
           <div className="flex items-end justify-between gap-4">
-            <h2 className="font-display text-3xl">Featured</h2>
+            <h2 className="font-display text-3xl">Recent Projects</h2>
           </div>
           <div className="space-y-16">
             {featured.map((project) => (

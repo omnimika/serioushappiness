@@ -121,6 +121,8 @@ export const bioSections: BioSection[] = [
         l("ADC Awards", "https://www.oneclub.org/awards/adcawards/-award/42847/cardboard-media"),
       ],
       [t("The Man (2024) for Sarah Vinitz Foundation")],
+      [t("EPIC.NOW (2025) Michelin restaurant VR dining experience OST")],
+      [t("Silvia Nani (2025) - music for Sketches of Argentina ")],
     ],
   },
   {

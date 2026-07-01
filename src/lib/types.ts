@@ -7,6 +7,10 @@ export type ContentBlock =
     }
   | { type: "album"; albumId: string }
   | { type: "youtube"; videoId: string; title?: string }
+  | {
+      type: "videos";
+      videos: { src: string; title: string; poster?: string; number?: string }[];
+    }
   | { type: "table"; headers: string[]; rows: string[][] };
 
 export type Project = {

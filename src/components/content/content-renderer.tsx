@@ -2,6 +2,7 @@ import { AlbumBlock } from "@/components/content/album-block";
 import { GalleryBlock } from "@/components/content/gallery-block";
 import { TableBlock } from "@/components/content/table-block";
 import { TextBlock } from "@/components/content/text-block";
+import { VideoGalleryBlock } from "@/components/content/video-gallery-block";
 import { YoutubeBlock } from "@/components/content/youtube-block";
 import type { ContentBlock } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -50,6 +51,8 @@ export function ContentRenderer({ blocks, className }: ContentRendererProps) {
                 title={block.title}
               />
             );
+          case "videos":
+            return <VideoGalleryBlock key={index} videos={block.videos} />;
           case "table":
             return (
               <TableBlock

@@ -1,0 +1,118 @@
+{
+  "slug": "epic-now",
+  "title": "EPIC.NOW",
+  "subtitle": "Immersive VR Omakase Experience, New York",
+  "description": "A multisensory VR omakase experience in New York — immersive score, spatial sound design, logo sound design, and audio branding by Vasily Beylin.",
+  "cover": "/projects/epicnow/article-madeinbed.png",
+  "tags": ["vr", "immersive", "sound design", "composer", "new york"],
+  "publishedAt": "2026-06-21",
+  "featured": true,
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "EPIC.NOW is a multisensory dining experience at the intersection of contemporary art, virtual reality, sound, and haute cuisine. Developed in New York in collaboration with Icca chef Kazushige Suzuki, the project reimagines the traditional omakase format as an immersive audiovisual journey."
+    },
+    {
+      "type": "text",
+      "markdown": "The performance unfolds across eight consecutive scenes. Each course is accompanied by a distinct virtual environment in which imagery, music, spatial sound, scent, and taste become equal elements of the narrative. Underwater landscapes, the birth of planets, mysterious caves, an opera stage, and visions of Edo-period Japan form a continuous emotional arc—from emergence and awakening to transformation and reflection."
+    },
+    {
+      "type": "text",
+      "markdown": "Vasily Beylin served as the project's composer and sound designer. He created an individual musical and sonic environment for each scene, carefully synchronized with the virtual space, the pacing of the experience, and the character of each dish. Pulsating low frequencies, airy flute textures, intricate percussion, nearly imperceptible layers of sound, and recurring musical motifs guide the audience's attention and connect the eight episodes into a unified composition."
+    },
+    {
+      "type": "text",
+      "markdown": "In EPIC.NOW, sound does not simply accompany the experience—it shapes the space and directs its emotional perception. Music becomes the connecting element between taste, image, scent, and memory, transforming the dining experience into an immersive work of art."
+    },
+    {
+      "type": "text",
+      "markdown": "Beyond the core immersive work, Vasily Beylin also created the company's logo sound design and audio branding—extending the sonic identity of EPIC.NOW across the introduction, transitions, and the overall guest experience."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Scenes"
+    },
+    {
+      "type": "videos",
+      "videos": [
+        {
+          "src": "/projects/epicnow/Epicure.Nowhere-.mov",
+          "title": "Intro",
+          "number": "00"
+        },
+        {
+          "src": "/projects/epicnow/Space-.mov",
+          "title": "Space",
+          "number": "01"
+        },
+        {
+          "src": "/projects/epicnow/Underwater-.mov",
+          "title": "Underwater",
+          "number": "02"
+        },
+        {
+          "src": "/projects/epicnow/Grottos-.mov",
+          "title": "Grotto",
+          "number": "03"
+        },
+        {
+          "src": "/projects/epicnow/Opera-.mov",
+          "title": "Opera",
+          "number": "04"
+        },
+        {
+          "src": "/projects/epicnow/Japan-.mov",
+          "title": "Japan",
+          "number": "05"
+        },
+        {
+          "src": "/projects/epicnow/Jungle-.mov",
+          "title": "Jungle",
+          "number": "06"
+        },
+        {
+          "src": "/projects/epicnow/Epicure.Nowhere-.mp4",
+          "title": "Sakura",
+          "number": "07"
+        },
+        {
+          "src": "/projects/epicnow/Epicure.Nowhere-.mp4",
+          "title": "Tokyo",
+          "number": "08"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Press"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/projects/epicnow/article-madeinbed.png",
+          "alt": "EPIC.NOW — Made in Bed",
+          "caption": "Made in Bed"
+        },
+        {
+          "src": "/projects/epicnow/article-madeinded-.webp",
+          "alt": "EPIC.NOW — press coverage",
+          "caption": "Press coverage"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "headers": ["Role", "Credit"],
+      "rows": [
+        ["Composer & Sound Designer", "Vasily Beylin"],
+        ["Logo Sound Design & Audio Branding", "Vasily Beylin"],
+        ["Chef", "Kazushige Suzuki (Icca)"],
+        ["Format", "Immersive VR Omakase"],
+        ["Location", "New York"]
+      ]
+    }
+  ]
+}
